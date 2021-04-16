@@ -1,3 +1,4 @@
+## Plugins
 ### Paper-Spigot 1.16.5
 * **Erroring Entity Remover:** Removes entities that would otherwise crash the server
 * **Fabric Discord Link:** Link a Discord bot to the server
