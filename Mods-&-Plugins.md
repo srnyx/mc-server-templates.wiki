@@ -3,10 +3,6 @@
 * soon
 
 ### Fabric 1.16.5
-* soon
-
-## Plugins
-### Paper-Spigot 1.16.5
 * **Erroring Entity Remover:** Removes entities that would otherwise crash the server
 * **Fabric Discord Link:** Link a Discord bot to the server
 * **PAL:** Dependency
@@ -32,6 +28,10 @@
 * **Smooth Boot:** Faster server boot
 * **Starlight:** Better light engine
 * **World Speicifc View Distance:** Set a specific view distance per world
+
+## Plugins
+### Paper-Spigot 1.16.5
+* soon
 
 ### Paper-Spigot 1.8.8
 * soon
