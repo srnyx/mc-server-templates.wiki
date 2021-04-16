@@ -1,3 +1,10 @@
+## Mods
+### Fabric 1.17
+* soon
+
+### Fabric 1.16.5
+* soon
+
 ## Plugins
 ### Paper-Spigot 1.16.5
 * **Erroring Entity Remover:** Removes entities that would otherwise crash the server
@@ -25,3 +32,6 @@
 * **Smooth Boot:** Faster server boot
 * **Starlight:** Better light engine
 * **World Speicifc View Distance:** Set a specific view distance per world
+
+### Paper-Spigot 1.8.8
+* soon
