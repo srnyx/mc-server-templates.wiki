@@ -1,3 +1,10 @@
+* Fabric (mods)
+   * 1.17
+   * 1.16.5
+* Paper-Spigot (plugins)
+   * 1.16.5
+   * 1.8.8
+
 ## Fabric (Mods)
 ### Fabric 1.17
 * **Erroring Entity Remover:** Removes entities that would otherwise crash the server
