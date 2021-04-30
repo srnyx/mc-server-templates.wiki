@@ -22,6 +22,7 @@
 * **[Servux](https://www.curseforge.com/minecraft/mc-mods/servux):** Provides more information for client-sided mods
 * **[Smooth Boot](https://www.curseforge.com/minecraft/mc-mods/smooth-boot):** Faster server boot
 * **[Starlight](https://github.com/Spottedleaf/Starlight):** Better light engine
+***
 
 ### 1.16.5
 * **[Erroring Entity Remover](https://www.curseforge.com/minecraft/mc-mods/erroring-entity-remover):** Removes entities that would otherwise crash the server
