@@ -51,29 +51,29 @@
 ## Paper-Spigot (Plugins)
 ### 1.16.5
 * **[Console Spam Fix](https://www.spigotmc.org/resources/console-spam-fix.18410/):** Removes irrelevant console messages
-* **[CoreProtect](https://www.spigotmc.org/resources/8631/):** 
-* **[DiscordSRV](https://www.spigotmc.org/resources/18494/):** 
-* **[EntityTrackerFixer](https://www.spigotmc.org/resources/70902/):** 
-* **[EssentialsX](https://www.spigotmc.org/resources/9089/):** 
-* **[EssentialsXChat](https://www.spigotmc.org/resources/9089/):** 
-* **[EssentialsXSpawn](https://www.spigotmc.org/resources/9089/):** 
-* **[FarmControl](https://www.spigotmc.org/resources/86923):** 
-* **[Fast Async WorldEdit](https://www.spigotmc.org/resources/13932/):** 
-* **[Fix Team Chat](https://www.spigotmc.org/resources/70726/):** 
-* **[LimitPillagers](https://www.spigotmc.org/resources/69733/):** 
-* **[LuckPerms](https://luckperms.net/):** 
-* **[Multiverse-Core](https://dev.bukkit.org/projects/multiverse-core):** 
-* **[Multiverse-Inventories](https://dev.bukkit.org/projects/multiverse-inventories):** 
-* **[MyCommand](https://dev.bukkit.org/projects/mycommand):** 
-* **[PlaceholderAPI](https://www.spigotmc.org/resources/6245/):** 
-* **[PluginManager](https://www.spigotmc.org/resources/69061/):** 
-* **[ProtocolLib](https://www.spigotmc.org/resources/1997/):** 
-* **[VanillaTweaks](https://www.spigotmc.org/resources/81288/):** 
-* **[Vault](https://www.spigotmc.org/resources/34315/):** 
-* **[Villager Optimiser](https://www.spigotmc.org/resources/68517/):** 
-* **[WorldEditSelectionVisualizer](https://www.spigotmc.org/resources/17311/):** 
-* **[WorldGuard Extra Flags](https://www.spigotmc.org/resources/4823/):** 
-* **[WorldGuard](https://dev.bukkit.org/projects/worldguard):** 
+* **[CoreProtect](https://www.spigotmc.org/resources/8631/):** Log block/entity changes and rollback griefing
+* **[DiscordSRV](https://www.spigotmc.org/resources/18494/):** Link the Minecraft server to a Discord server
+* **[EntityTrackerFixer](https://www.spigotmc.org/resources/70902/):** Fix entity tracking to make it less laggy
+* **[EssentialsX](https://www.spigotmc.org/resources/9089/):** Basic commands and tools for a server
+* **[EssentialsXChat](https://www.spigotmc.org/resources/9089/):** Chat formatter
+* **[EssentialsXSpawn](https://www.spigotmc.org/resources/9089/):** Spawn manager
+* **[FarmControl](https://www.spigotmc.org/resources/86923):** Farm management to prevent lag
+* **[Fast Async WorldEdit](https://www.spigotmc.org/resources/13932/):** Faster version of WorldEdit, which is used to "build" things
+* **[Fix Team Chat](https://www.spigotmc.org/resources/70726/):** Adds back team prefixing in chat
+* **[LimitPillagers](https://www.spigotmc.org/resources/69733/):** Pillager limiter to prevent lag
+* **[LuckPerms](https://luckperms.net/):** Permissions plugin to give ranks to people
+* **[Multiverse-Core](https://dev.bukkit.org/projects/multiverse-core):** World management plugin to create/delete worlds
+* **[Multiverse-Inventories](https://dev.bukkit.org/projects/multiverse-inventories):** Keep inventories in sync across worlds
+* **[MyCommand](https://dev.bukkit.org/projects/mycommand):** Create advanced or basic custom commands
+* **[PlaceholderAPI](https://www.spigotmc.org/resources/6245/):** An API for placeholders, used by many plugins
+* **[PluginManager](https://www.spigotmc.org/resources/69061/):** Manage plugins, useful if another plugin doesn't have a reload command
+* **[ProtocolLib](https://www.spigotmc.org/resources/1997/):** A library of protocols
+* **[VanillaTweaks](https://www.spigotmc.org/resources/81288/):** Plugin port of the VanillaTweak datapacks
+* **[Vault](https://www.spigotmc.org/resources/34315/):** API for economy, prefixes, and a ton of other things
+* **[Villager Optimiser](https://www.spigotmc.org/resources/68517/):** Optimise villagers
+* **[WorldEditSelectionVisualizer](https://www.spigotmc.org/resources/17311/):** See particles around the thing you are selecting with WorldEdit
+* **[WorldGuard Extra Flags](https://www.spigotmc.org/resources/4823/):** Adds more flags to WorldGuard regions
+* **[WorldGuard](https://dev.bukkit.org/projects/worldguard):** Create protected regions and specify certain flags
 
 ### 1.8.8
 * soon
