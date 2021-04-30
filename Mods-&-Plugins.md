@@ -31,23 +31,23 @@
 * **[Carpet TIS Addition](https://www.curseforge.com/minecraft/mc-mods/carpet-tis-addition):** Event more optimization flags
 * **[Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api):** Dependency for most mods
 * **[Carpet](https://www.curseforge.com/minecraft/mc-mods/carpet):** Optimization flags
-* **Fabric Console:** Provides colors in console
+* **Fabric Console](https://www.curseforge.com/minecraft/mc-mods/fabric-console):** Provides colors in console
 * **[Fabric Language Kotlin](https://www.curseforge.com/minecraft/mc-mods/fabric-language-kotlin):** Dependency
-* **Gunpowder Base:** Dependency for Gunpowder mods
-* **Gunpowder Utilities:** Provides useful commands
-* **Jline:** Provides Jline in command prompt console
-* **Krypton:** Optimization
+* **[Gunpowder Base](https://www.curseforge.com/minecraft/mc-mods/gunpowder-mc):** Dependency for Gunpowder mods
+* **[Gunpowder Utilities](https://www.curseforge.com/minecraft/mc-mods/gunpowder-utilities):** Provides useful commands
+* **[Jline](https://www.curseforge.com/minecraft/mc-mods/jline-for-minecraft-dedicated-server):** Provides Jline in command prompt console
+* **[Krypton](https://www.curseforge.com/minecraft/mc-mods/krypton):** Optimization
 * **[LazyDFU](https://www.curseforge.com/minecraft/mc-mods/lazydfu):** Faster server boot
-* **Lithium:** Optimizations
-* **Mixintrace:** More crash log details
-* **NotEnoughCrashes:** More crash log details
-* **ModUpdater:** Alerts of new opted-in mod updates
-* **Overworld Two:** Optimized world generation (no noticeable terrain differences)
-* **RandomPatches:** Patches random things
+* **[Lithium](https://www.curseforge.com/minecraft/mc-mods/lithium):** Optimizations
+* **[MixinTrace](https://www.curseforge.com/minecraft/mc-mods/mixintrace):** More crash log details
+* **[Not Enough Crashes](https://www.curseforge.com/minecraft/mc-mods/not-enough-crashes):** More crash log details
+* **[ModUpdater](https://www.curseforge.com/minecraft/mc-mods/modupdater):** Alerts of new opted-in mod updates
+* **[Overworld Two](https://www.curseforge.com/minecraft/mc-mods/overworld-two):** Optimized world generation (no noticeable terrain differences)
+* **[RandomPatches](https://www.curseforge.com/minecraft/mc-mods/randompatches-fabric):** Patches random things
 * **[Servux](https://www.curseforge.com/minecraft/mc-mods/servux):** Provides more information for client-sided mods
 * **[Smooth Boot](https://www.curseforge.com/minecraft/mc-mods/smooth-boot):** Faster server boot
 * **[Starlight](https://github.com/Spottedleaf/Starlight):** Better light engine
-* **World Speicifc View Distance:** Set a specific view distance per world
+* **[World Speicifc View Distance]():** Set a specific view distance per world
 ***
 ## Paper-Spigot (Plugins)
 ### 1.16.5
