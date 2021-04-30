@@ -1,6 +1,6 @@
 * Fabric (mods)
-   * 1.17
-   * 1.16.5
+   * [1.17](https://github.com/srnyx/mc-server-templates/wiki/Mods-&-Plugins#fabric-117)
+   * [1.16.5](https://github.com/srnyx/mc-server-templates/wiki/Mods-&-Plugins#fabric-1165)
 * Paper-Spigot (plugins)
    * 1.16.5
    * 1.8.8
