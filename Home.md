@@ -1,10 +1,10 @@
 Welcome to the **mc-server-templates** wiki!
 
-# To Download:
+## To Download:
 1. Download either `Source code (zip)` or `Source code (tar.gz)` from the latest [release](https://github.com/srnyx/mc-server-templates/releases)
 2. Drag the template(s) you want out of the zip file
 3. Wait for it to copy the files
 4. Delete the zip folder, but, make sure you don't delete the extracted template(s)
 5. Start the server(s)
-* Windows: Run `start.bat`
-* Other: Run `start.sh`
+Windows: Run `start.bat`
+Other: Run `start.sh`
