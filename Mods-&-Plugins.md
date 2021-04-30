@@ -6,7 +6,7 @@
    * [1.8.8](https://github.com/srnyx/mc-server-templates/wiki/Mods-&-Plugins#paper-spigot-188)
 
 ## Fabric (Mods)
-### Fabric 1.17
+### 1.17
 * **Erroring Entity Remover:** Removes entities that would otherwise crash the server
 * **Fabric Discord Link:** Link a Discord bot to the server
 * **PAL:** Dependency
@@ -21,7 +21,7 @@
 * **Smooth Boot:** Faster server boot
 * **Starlight:** Better light engine
 
-### Fabric 1.16.5
+### 1.16.5
 * **Erroring Entity Remover:** Removes entities that would otherwise crash the server
 * **Fabric Discord Link:** Link a Discord bot to the server
 * **PAL:** Dependency
@@ -49,7 +49,7 @@
 * **World Speicifc View Distance:** Set a specific view distance per world
 
 ## Paper-Spigot (Plugins)
-### Paper-Spigot 1.16.5
+### 1.16.5
 * **[Console Spam Fix](https://www.spigotmc.org/resources/console-spam-fix.18410/):** Removes irrelevant console messages
 * **[CoreProtect](https://www.spigotmc.org/resources/coreprotect.8631/):** 
 * **[DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/):** 
@@ -75,5 +75,5 @@
 * **[WorldGuard Extra Flags](https://www.spigotmc.org/resources/worldguard-extra-flags.4823/):** 
 * **[WorldGuard](https://dev.bukkit.org/projects/worldguard):** 
 
-### Paper-Spigot 1.8.8
+### 1.8.8
 * soon
