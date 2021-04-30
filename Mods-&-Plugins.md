@@ -1,4 +1,4 @@
-## Mods
+## Fabric (Mods)
 ### Fabric 1.17
 * **Erroring Entity Remover:** Removes entities that would otherwise crash the server
 * **Fabric Discord Link:** Link a Discord bot to the server
@@ -41,7 +41,7 @@
 * **Starlight:** Better light engine
 * **World Speicifc View Distance:** Set a specific view distance per world
 
-## Plugins
+## Paper-Spigot (Plugins)
 ### Paper-Spigot 1.16.5
 * **[Console Spam Fix](https://www.spigotmc.org/resources/console-spam-fix.18410/):** Removes irrelevant console messages
 * **[CoreProtect](https://www.spigotmc.org/resources/coreprotect.8631/):** 
