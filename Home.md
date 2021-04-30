@@ -1,5 +1,9 @@
 Welcome to the **mc-server-templates** wiki!
 
+### Pages:
+* Home
+* Mods & Plugins
+
 ### Download:
 1. Download either `Source code (zip)` or `Source code (tar.gz)` from the latest [release](https://github.com/srnyx/mc-server-templates/releases)
 2. Drag the template(s) you want out of the zip file
