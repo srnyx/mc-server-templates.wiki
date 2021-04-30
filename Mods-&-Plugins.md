@@ -7,19 +7,19 @@
 
 ## Fabric (Mods)
 ### 1.17
-* **Erroring Entity Remover:** Removes entities that would otherwise crash the server
-* **Fabric Discord Link:** Link a Discord bot to the server
-* **PAL:** Dependency
-* **Anonymize:** Hide player IPs from logs
-* **Carpet Extra:** More optimization flags
-* **Carpet TIS Addition:** Event more optimization flags
-* **Fabric API:** Dependency
-* **Carpet:** Optimization flags
-* **Fabric Language Kotlin:** Dependency
-* **LazyDFU:** Faster server boot
-* **Servux:** Provides more information for client-sided mods
-* **Smooth Boot:** Faster server boot
-* **Starlight:** Better light engine
+* **[Erroring Entity Remover](https://www.curseforge.com/minecraft/mc-mods/erroring-entity-remover):** Removes entities that would otherwise crash the server
+* **[Fabric-Discord-Link](https://www.curseforge.com/minecraft/mc-mods/fabric-discord-link):** Link a Discord bot to the server
+* **[PlayerAbilityLib](https://www.curseforge.com/minecraft/mc-mods/pal):** Dependency
+* **[Anonymize](https://github.com/NucleoidMC/anonymize):** Hide player IPs from logs
+* **[Carpet Extra](https://www.curseforge.com/minecraft/mc-mods/carpet-extra):** More optimization flags
+* **[Carpet TIS Addition](https://www.curseforge.com/minecraft/mc-mods/carpet-tis-addition):** Event more optimization flags
+* **[Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api):** Dependency for most mods
+* **[Carpet](https://www.curseforge.com/minecraft/mc-mods/carpet):** Optimization flags
+* **[Fabric Language Kotlin](https://www.curseforge.com/minecraft/mc-mods/fabric-language-kotlin):** Dependency
+* **[LazyDFU](https://www.curseforge.com/minecraft/mc-mods/lazydfu):** Faster server boot
+* **[Servux](https://www.curseforge.com/minecraft/mc-mods/servux):** Provides more information for client-sided mods
+* **[Smooth Boot](https://www.curseforge.com/minecraft/mc-mods/smooth-boot):** Faster server boot
+* **[Starlight](https://github.com/Spottedleaf/Starlight):** Better light engine
 
 ### 1.16.5
 * **Erroring Entity Remover:** Removes entities that would otherwise crash the server
