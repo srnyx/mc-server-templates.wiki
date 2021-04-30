@@ -89,8 +89,8 @@
 * **[PluginManager](https://www.spigotmc.org/resources/69061/):** Manage plugins, useful if another plugin doesn't have a reload command
 * **[ProtocolLib](https://www.spigotmc.org/resources/1997/):** A library of protocols
 * **[Vault](https://www.spigotmc.org/resources/34315/):** API for economy, prefixes, and a ton of other things
-* **[ViaVersion]():** 
+* **[ViaVersion](https://www.spigotmc.org/resources/19254/):** Allows for versions higher than 1.8.8 (1.8.9+) to join the server (this includes 1.16.5)
 * **[WorldEditSelectionVisualizer](https://www.spigotmc.org/resources/17311/):** See particles around the thing you are selecting with WorldEdit
 * **[WorldGuard Extra Flags](https://www.spigotmc.org/resources/4823/):** Adds more flags to WorldGuard regions
-* **[ViaVersion]():** 
-* **[ViaVersion]():** 
+* **[WorldMania](https://www.spigotmc.org/resources/83764/):** World management plugins similar to Multiverse
+* **[WorldGuard](https://dev.bukkit.org/projects/worldguard):** Create protected regions and specify certain flags
