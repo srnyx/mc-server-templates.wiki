@@ -4,9 +4,7 @@
 * [Paper-Spigot (Plugins)](https://github.com/srnyx/mc-server-templates/wiki/Mods-&-Plugins#paper-spigot-plugins)
    * [1.16.5](https://github.com/srnyx/mc-server-templates/wiki/Mods-&-Plugins#paper-spigot-1165)
    * [1.8.8](https://github.com/srnyx/mc-server-templates/wiki/Mods-&-Plugins#paper-spigot-188)
-
 ***
-
 ## Fabric (Mods)
 ### 1.17
 * **[Erroring Entity Remover](https://www.curseforge.com/minecraft/mc-mods/erroring-entity-remover):** Removes entities that would otherwise crash the server
