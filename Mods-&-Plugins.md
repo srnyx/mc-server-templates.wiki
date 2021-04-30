@@ -3,7 +3,7 @@
    * [1.17](https://github.com/srnyx/mc-server-templates/wiki/Mods-&-Plugins#117)
    * [1.16.5](https://github.com/srnyx/mc-server-templates/wiki/Mods-&-Plugins#1165)
 * **[Paper-Spigot (Plugins)](https://github.com/srnyx/mc-server-templates/wiki/Mods-&-Plugins#paper-spigot-plugins)**
-   * [1.16.5](https://github.com/srnyx/mc-server-templates/wiki/Mods-&-Plugins#1165)
+   * [1.16.5](https://github.com/srnyx/mc-server-templates/wiki/Mods-&-Plugins#1165-1)
    * [1.8.8](https://github.com/srnyx/mc-server-templates/wiki/Mods-&-Plugins#188)
 ***
 ## Fabric (Mods)
