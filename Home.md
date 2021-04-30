@@ -6,7 +6,5 @@ Welcome to the **mc-server-templates** wiki!
 3. Wait for it to copy the files
 4. Delete the zip folder, but, make sure you don't delete the extracted template(s)
 5. Start the server(s)
-     
 a. Windows: Run `start.bat`
-     
-b. Other: Run `start.sh`
+Other: Run `start.sh`
