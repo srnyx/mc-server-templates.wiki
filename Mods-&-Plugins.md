@@ -77,4 +77,20 @@
 * **[WorldGuard](https://dev.bukkit.org/projects/worldguard):** Create protected regions and specify certain flags
 
 ### 1.8.8
-* soon
+* **[Console Spam Fix](https://www.spigotmc.org/resources/console-spam-fix.18410/):** Removes irrelevant console messages
+* **[DiscordSRV](https://www.spigotmc.org/resources/18494/):** Link the Minecraft server to a Discord server
+* **[EssentialsX](https://www.spigotmc.org/resources/9089/):** Basic commands and tools for a server
+* **[EssentialsXChat](https://www.spigotmc.org/resources/9089/):** Chat formatter
+* **[EssentialsXSpawn](https://www.spigotmc.org/resources/9089/):** Spawn manager
+* **[Fast Async WorldEdit](https://www.spigotmc.org/resources/13932/):** Faster version of WorldEdit, which is used to "build" things
+* **[LuckPerms](https://luckperms.net/):** Permissions plugin to give ranks to people
+* **[MyCommand](https://dev.bukkit.org/projects/mycommand):** Create advanced or basic custom commands
+* **[PlaceholderAPI](https://www.spigotmc.org/resources/6245/):** An API for placeholders, used by many plugins
+* **[PluginManager](https://www.spigotmc.org/resources/69061/):** Manage plugins, useful if another plugin doesn't have a reload command
+* **[ProtocolLib](https://www.spigotmc.org/resources/1997/):** A library of protocols
+* **[Vault](https://www.spigotmc.org/resources/34315/):** API for economy, prefixes, and a ton of other things
+* **[ViaVersion]():** 
+* **[WorldEditSelectionVisualizer](https://www.spigotmc.org/resources/17311/):** See particles around the thing you are selecting with WorldEdit
+* **[WorldGuard Extra Flags](https://www.spigotmc.org/resources/4823/):** Adds more flags to WorldGuard regions
+* **[ViaVersion]():** 
+* **[ViaVersion]():** 
