@@ -51,28 +51,28 @@
 ## Paper-Spigot (Plugins)
 ### 1.16.5
 * **[Console Spam Fix](https://www.spigotmc.org/resources/console-spam-fix.18410/):** Removes irrelevant console messages
-* **[CoreProtect](https://www.spigotmc.org/resources/coreprotect.8631/):** 
-* **[DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/):** 
-* **[EntityTrackerFixer](https://www.spigotmc.org/resources/entitytrackerfixer-fix-1-14-4-1-16-2-entitytick-lag.70902/):** 
-* **[EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/):** 
-* **[EssentialsXChat](https://www.spigotmc.org/resources/essentialsx.9089/):** 
-* **[EssentialsXSpawn](https://www.spigotmc.org/resources/essentialsx.9089/):** 
-* **[FarmControl](https://www.spigotmc.org/resources/farmcontrol-1-15-1-16.86923/):** 
-* **[Fast Async WorldEdit](https://www.spigotmc.org/resources/fast-async-worldedit.13932/):** 
-* **[Fix Team Chat](https://www.spigotmc.org/resources/fix-team-chat.70726/):** 
-* **[LimitPillagers](https://www.spigotmc.org/resources/limitpillagers-fix-outpost-spawns-and-more.69733/):** 
+* **[CoreProtect](https://www.spigotmc.org/resources/8631/):** 
+* **[DiscordSRV](https://www.spigotmc.org/resources/18494/):** 
+* **[EntityTrackerFixer](https://www.spigotmc.org/resources/70902/):** 
+* **[EssentialsX](https://www.spigotmc.org/resources/9089/):** 
+* **[EssentialsXChat](https://www.spigotmc.org/resources/9089/):** 
+* **[EssentialsXSpawn](https://www.spigotmc.org/resources/9089/):** 
+* **[FarmControl](https://www.spigotmc.org/resources/86923):** 
+* **[Fast Async WorldEdit](https://www.spigotmc.org/resources/13932/):** 
+* **[Fix Team Chat](https://www.spigotmc.org/resources/70726/):** 
+* **[LimitPillagers](https://www.spigotmc.org/resources/69733/):** 
 * **[LuckPerms](https://luckperms.net/):** 
 * **[Multiverse-Core](https://dev.bukkit.org/projects/multiverse-core):** 
 * **[Multiverse-Inventories](https://dev.bukkit.org/projects/multiverse-inventories):** 
 * **[MyCommand](https://dev.bukkit.org/projects/mycommand):** 
-* **[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/):** 
-* **[PluginManager](https://www.spigotmc.org/resources/pluginmanager.69061/):** 
-* **[ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/):** 
-* **[VanillaTweaks](https://www.spigotmc.org/resources/vanillatweaks.81288/):** 
-* **[Vault](https://www.spigotmc.org/resources/vault.34315/):** 
-* **[Villager Optimiser](https://www.spigotmc.org/resources/villager-optimiser-1-14-2-1-16-5.68517/):** 
-* **[WorldEditSelectionVisualizer](https://www.spigotmc.org/resources/worldeditselectionvisualizer-1-7-10-1-16-x.17311/):** 
-* **[WorldGuard Extra Flags](https://www.spigotmc.org/resources/worldguard-extra-flags.4823/):** 
+* **[PlaceholderAPI](https://www.spigotmc.org/resources/6245/):** 
+* **[PluginManager](https://www.spigotmc.org/resources/69061/):** 
+* **[ProtocolLib](https://www.spigotmc.org/resources/1997/):** 
+* **[VanillaTweaks](https://www.spigotmc.org/resources/81288/):** 
+* **[Vault](https://www.spigotmc.org/resources/34315/):** 
+* **[Villager Optimiser](https://www.spigotmc.org/resources/68517/):** 
+* **[WorldEditSelectionVisualizer](https://www.spigotmc.org/resources/17311/):** 
+* **[WorldGuard Extra Flags](https://www.spigotmc.org/resources/4823/):** 
 * **[WorldGuard](https://dev.bukkit.org/projects/worldguard):** 
 
 ### 1.8.8
