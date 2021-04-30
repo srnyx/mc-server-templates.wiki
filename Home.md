@@ -1,8 +1,8 @@
 Welcome to the **mc-server-templates** wiki!
 
 ### Pages:
-* Home
-* Mods & Plugins
+* [Home](https://github.com/srnyx/mc-server-templates/wiki)
+* [Mods & Plugins](https://github.com/srnyx/mc-server-templates/wiki/Mods-&-Plugins)
 
 ### Download:
 1. Download either `Source code (zip)` or `Source code (tar.gz)` from the latest [release](https://github.com/srnyx/mc-server-templates/releases)
