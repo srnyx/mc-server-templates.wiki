@@ -31,7 +31,7 @@
 * **[Carpet TIS Addition](https://www.curseforge.com/minecraft/mc-mods/carpet-tis-addition):** Event more optimization flags
 * **[Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api):** Dependency for most mods
 * **[Carpet](https://www.curseforge.com/minecraft/mc-mods/carpet):** Optimization flags
-* **Fabric Console](https://www.curseforge.com/minecraft/mc-mods/fabric-console):** Provides colors in console
+* **[Fabric Console](https://www.curseforge.com/minecraft/mc-mods/fabric-console):** Provides colors in console
 * **[Fabric Language Kotlin](https://www.curseforge.com/minecraft/mc-mods/fabric-language-kotlin):** Dependency
 * **[Gunpowder Base](https://www.curseforge.com/minecraft/mc-mods/gunpowder-mc):** Dependency for Gunpowder mods
 * **[Gunpowder Utilities](https://www.curseforge.com/minecraft/mc-mods/gunpowder-utilities):** Provides useful commands
