@@ -83,6 +83,7 @@
 * **[EssentialsXChat](https://www.spigotmc.org/resources/9089/):** Chat formatter
 * **[EssentialsXSpawn](https://www.spigotmc.org/resources/9089/):** Spawn manager
 * **[Fast Async WorldEdit](https://www.spigotmc.org/resources/13932/):** Faster version of WorldEdit, which is used to "build" things
+* **[Gson-Spigot](https://www.spigotmc.org/resources/72187/):** This is for PluginManager to work properly
 * **[LuckPerms](https://luckperms.net/):** Permissions plugin to give ranks to people
 * **[MyCommand](https://dev.bukkit.org/projects/mycommand):** Create advanced or basic custom commands
 * **[PlaceholderAPI](https://www.spigotmc.org/resources/6245/):** An API for placeholders, used by many plugins
