@@ -82,7 +82,7 @@
 * **[EssentialsX](https://www.spigotmc.org/resources/9089/):** Basic commands and tools for a server.
 * **[EssentialsXChat](https://www.spigotmc.org/resources/9089/):** Chat formatter.
 * **[EssentialsXSpawn](https://www.spigotmc.org/resources/9089/):** Spawn manager.
-* **[Fast Async WorldEdit](https://www.spigotmc.org/resources/13932/):** Faster version of WorldEdit, which is used to "build" things. *This plugin's plugin.yml has been modified to work with other plugins.*
+* **[Fast Async WorldEdit](https://www.spigotmc.org/resources/13932/):** Faster version of WorldEdit, which is used to "build" things.
 * **[Gson-Spigot](https://www.spigotmc.org/resources/72187/):** This is for PluginManager to work properly.
 * **[LuckPerms](https://luckperms.net/):** Permissions plugin to give ranks to people.
 * **[MyCommand](https://dev.bukkit.org/projects/mycommand):** Create advanced or basic custom commands.
@@ -91,7 +91,7 @@
 * **[ProtocolLib](https://www.spigotmc.org/resources/1997/):** A library of protocols.
 * **[Vault](https://www.spigotmc.org/resources/34315/):** API for economy, prefixes, and a ton of other things.
 * **[ViaVersion](https://www.spigotmc.org/resources/19254/):** Allows for versions higher than 1.8.8 (1.8.9+) to join the server (this includes 1.16.5).
-* **[WorldEditSelectionVisualizer](https://www.spigotmc.org/resources/17311/):** See particles around the thing you are selecting with WorldEdit. *This plugin's plugin.yml has been modified to work with other plugins.*
+* **[WorldEditSelectionVisualizer](https://www.spigotmc.org/resources/17311/):** See particles around the thing you are selecting with WorldEdit.
 * **[WorldGuard Extra Flags](https://www.spigotmc.org/resources/4823/):** Adds more flags to WorldGuard regions.
 * **[WorldMania](https://www.spigotmc.org/resources/83764/):** World management plugins similar to Multiverse.
-* **[WorldGuard](https://dev.bukkit.org/projects/worldguard):** Create protected regions and specify certain flags. *This plugin's plugin.yml has been modified to work with other plugins.*
+* **[WorldGuard](https://dev.bukkit.org/projects/worldguard):** Create protected regions and specify certain flags.
