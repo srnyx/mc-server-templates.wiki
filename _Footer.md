@@ -1,1 +1,1 @@
-[https://srnyx.xyz/](https://srnyx.xyz/)
+[https://docs.srnyx.xyz/templates/mc-templates](https://docs.srnyx.xyz/templates/mc-templates)
