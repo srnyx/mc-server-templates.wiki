@@ -1,1 +1,0 @@
-**Please go to https://docs.srnyx.xyz/templates/mc-templates for the wiki**
